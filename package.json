@@ -1,0 +1,23 @@
+{
+  "name": "mikroprozessortechnik-uebungstool",
+  "version": "1.0.0",
+  "description": "Interactive learning tool for microprocessor technology concepts",
+  "type": "module",
+  "scripts": {
+    "dev": "http-server -p 3000 -o",
+    "start": "http-server -p 3000",
+    "preview": "http-server -p 8080"
+  },
+  "keywords": [
+    "microprocessor",
+    "education",
+    "quiz",
+    "electronics",
+    "embedded"
+  ],
+  "author": "Claude Code",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
