@@ -1,0 +1,66 @@
+
+# -----------------------------
+# C / CMake - Build artifacts
+# -----------------------------
+
+# Build directories (common)
+/build/
+/bin/
+/obj/
+
+# CMake files and build folders
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/cmake-build-*/
+
+# Executables and temporary build outputs
+untitled
+*.out
+*.exe
+*.app
+
+# Object files, libraries
+*.o
+*.obj
+*.lo
+*.a
+*.so
+*.dylib
+
+# -----------------------------
+# Editor / OS
+# -----------------------------
+
+.vscode/
+.idea/
+/.idea/
+*.swp
+*~
+.DS_Store
+
+# JetBrains HTTP client / datasources (kept from original file)
+/shelf/
+/workspace.xml
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+
+# -----------------------------
+# Node / Playwright (tests)
+# -----------------------------
+
+node_modules/
+.playwright/
+
+# -----------------------------
+# Logs, caches, misc
+# -----------------------------
+
+*.log
+*.tmp
+*.cache
+
+# Ignore local test artifacts
+/Testing/
